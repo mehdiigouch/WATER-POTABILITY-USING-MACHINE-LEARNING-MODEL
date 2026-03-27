@@ -1,3 +1,6 @@
+# WATER-POTABILITY-USING-MACHINE-LEARNING-MODEL
+the prediction of potability of water using machine learning models
+
 # water_potability
 
 <a target="_blank" href="https://cookiecutter-data-science.drivendata.org/">
